@@ -20,7 +20,8 @@ You must successfully navigate the game board and destroy your opponent with one
     }
 
 Your algorithm will return only the following
-"move [N|E|S|W|NE|NW|SE|SW]"
-"shoot [N|E|S|W|NE|NW|SE|SW]"
-"break [N|E|S|W|NE|NW|SE|SW]"
-"view" 
+
+ * "move [N|E|S|W|NE|NW|SE|SW]"
+ * "shoot [N|E|S|W|NE|NW|SE|SW]"
+ * "break [N|E|S|W|NE|NW|SE|SW]"
+ * "view" 
